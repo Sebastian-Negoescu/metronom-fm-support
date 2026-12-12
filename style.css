@@ -7,7 +7,7 @@ a:focus-visible { outline: 3px solid #9e4620; outline-offset: 3px; }
 header, footer { padding: 1.25rem 0; }
 header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem 1.5rem; border-bottom: 1px solid #c5c9bd; }
 .brand { display: inline-flex; gap: .6rem; align-items: center; font-weight: 750; }
-.record { width: 1.6rem; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #faf8f1 0 7%, #c4644e 8% 28%, #273e35 29% 55%, #779181 56% 61%, #273e35 62%); }
+.brand img { display: block; width: 4rem; height: auto; flex: none; }
 nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
 nav [aria-current] { color: #202e29; font-weight: 700; }
 main { margin: clamp(2.25rem, 8vw, 5rem) 0; }
